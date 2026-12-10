@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://apartmentman.github.io/sitemap.xml
