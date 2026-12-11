@@ -459,7 +459,7 @@ footer{background:#f4f3ef;color:var(--muted);padding:38px 0 calc(26px + var(--ba
 .foot-info b{color:var(--ink-2);font-weight:600;margin-right:6px}
 .foot-note{margin-top:18px;display:grid;gap:5px;font-size:11px;line-height:1.7;color:var(--muted-2)}
 .foot-note p::before{content:"※ ";opacity:.7}
-.foot-op{margin-top:16px;font-size:11px;color:var(--muted)}
+.foot-op{margin-top:16px;font-size:11.5px;color:rgba(0,0,0,.34);letter-spacing:.01em}
 .foot-copy{margin-top:10px;font-family:var(--sans);font-size:10px;letter-spacing:.1em;color:#a4a29c}
 
 /* 모바일 하단 고정바 */
