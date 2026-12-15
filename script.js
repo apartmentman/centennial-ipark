@@ -64,7 +64,7 @@
   /* ---------- 4. 예약 폼 ---------- */
   var TEL_DISPLAY = "1800-6589";
   var FORMSUBMIT_EMAIL = "realnest@naver.com";
-  var ENDPOINT = "https://formsubmit.co/ajax/" + encodeURIComponent(FORMSUBMIT_EMAIL);
+  var ENDPOINT = "https://script.google.com/macros/s/AKfycbyAYxWrnKOfKm80mg0H-g2mHyw7LARbAmCsqJEgHjDoFHV6Yhil_04QSLHeY1WFv7UA6g/exec";
 
   var form = $("#reservationForm");
   var submitBtn = $("#submitBtn");
@@ -198,11 +198,16 @@
 
       fetch(ENDPOINT, {
         method: "POST",
-        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
         body: JSON.stringify(payload)
       }).then(function (res) {
         if (!res.ok) throw new Error("HTTP " + res.status);
-        return res.json().catch(function () { return {}; });
+        return res.text().then(function (raw) {
+          var data = null;
+          try { data = raw ? JSON.parse(raw) : null; } catch (err) { data = null; }
+          if (!data || (data.success !== true && data.success !== "true")) throw new Error("SUCCESS_FALSE");
+          return data;
+        });
       }).then(function () {
         openModal({
           ok: true,
