@@ -171,7 +171,7 @@ h1,h2,h3{color:var(--ink);line-height:1.25;letter-spacing:-.03em}
 
 /* ---------- 4. 핵심 요약 ---------- */
 .facts{
-  display:grid;grid-template-columns:repeat(4,1fr);
+  display:grid;grid-template-columns:repeat(3,1fr);
   max-width:var(--wrap);margin:0 auto;
   padding:0 var(--pad);
   border-bottom:1px solid var(--line-2);
@@ -609,7 +609,6 @@ body.modal-open{overflow:hidden}
   .f-row{grid-template-columns:1fr}
   .f-row .f-field + .f-field{margin-top:14px}
   .facts b{font-size:12.5px}
-  .facts li:last-child b{font-size:11px;white-space:nowrap}
   .icard figcaption{font-size:12px;margin-top:7px}
   .tbtn{height:36px;min-width:54px;padding:0 9px;font-size:12.5px}
   .hero-cta{width:100%;max-width:340px}
