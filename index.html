@@ -88,11 +88,43 @@
   ]
 }
 </script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SiteNavigationElement",
+      "@id": "https://xn--hc0bk2ie5n81derar6fjvdmrwq0be6g.site/#nav-info",
+      "name": "사업안내",
+      "url": "https://xn--hc0bk2ie5n81derar6fjvdmrwq0be6g.site/info/"
+    },
+    {
+      "@type": "SiteNavigationElement",
+      "@id": "https://xn--hc0bk2ie5n81derar6fjvdmrwq0be6g.site/#nav-plan",
+      "name": "평면안내",
+      "url": "https://xn--hc0bk2ie5n81derar6fjvdmrwq0be6g.site/plan/"
+    },
+    {
+      "@type": "SiteNavigationElement",
+      "@id": "https://xn--hc0bk2ie5n81derar6fjvdmrwq0be6g.site/#nav-location",
+      "name": "오시는길",
+      "url": "https://xn--hc0bk2ie5n81derar6fjvdmrwq0be6g.site/location/"
+    },
+    {
+      "@type": "SiteNavigationElement",
+      "@id": "https://xn--hc0bk2ie5n81derar6fjvdmrwq0be6g.site/#nav-reserve",
+      "name": "방문예약",
+      "url": "https://xn--hc0bk2ie5n81derar6fjvdmrwq0be6g.site/reserve/"
+    }
+  ]
+}
+</script>
 <script>document.documentElement.classList.add('js');</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=202612241430">
+<link rel="stylesheet" href="styles.css?v=20261226">
 </head>
 <body>
 
@@ -118,6 +150,12 @@
       <span class="hd-call-t">대표문의</span><b>1800-6589</b>
     </a>
   </div>
+  <nav class="hd-gnb" aria-label="현장 안내 메뉴">
+    <a href="/info/">사업안내</a>
+    <a href="/plan/">평면안내</a>
+    <a href="/location/">오시는길</a>
+    <a href="/reserve/">방문예약</a>
+  </nav>
 </header>
 
 <main id="top">

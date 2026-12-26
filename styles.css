@@ -616,3 +616,55 @@ body.modal-open{overflow:hidden}
   .hero-cta{width:100%;max-width:340px}
   .promo-call{width:100%;max-width:320px;justify-content:center}
 }
+
+/* ---------- 14. 자연노출 서브메뉴 · 서브페이지 ---------- */
+:root{--hd-h:90px}
+.hd-in{height:54px}
+.hd-gnb{display:flex;align-items:stretch;justify-content:center;gap:2px;max-width:var(--wrap);margin:0 auto;padding:0 var(--pad);height:36px;border-top:1px solid var(--line-2)}
+.hd-gnb a{position:relative;display:inline-flex;align-items:center;padding:0 20px;font-size:13px;font-weight:700;color:#45546b;letter-spacing:-.01em;white-space:nowrap;transition:color .16s ease}
+.hd-gnb a:hover{color:var(--navy)}
+.hd-gnb a[aria-current="page"]{color:var(--navy)}
+.hd-gnb a[aria-current="page"]::after{content:"";position:absolute;left:20px;right:20px;bottom:0;height:2px;background:var(--accent)}
+
+.pg-hero{position:relative;padding:calc(var(--hd-h) + clamp(26px,3.6vw,44px)) var(--pad) clamp(22px,3vw,34px);text-align:center;background:linear-gradient(180deg,#e9eef5 0%,#f5f7fa 56%,var(--white) 100%)}
+.crumb{display:flex;align-items:center;justify-content:center;gap:7px;font-size:11.5px;color:#8b96a7;margin-bottom:14px}
+.crumb a{color:#7a8799}
+.crumb a:hover{color:var(--navy)}
+.crumb span{color:#b3bfd0}
+.crumb b{color:#45546b;font-weight:700}
+.pg-hero h1{margin-top:7px;font-size:clamp(22px,3.2vw,34px);font-weight:800;letter-spacing:-.045em;line-height:1.24}
+.pg-lead{margin:12px auto 0;max-width:640px;font-size:clamp(12.5px,1.5vw,14.5px);font-weight:500;color:#4f5c70;line-height:1.75}
+
+.pg-spec{max-width:820px;margin:0 auto;border-top:1px solid var(--line)}
+.pg-spec div{display:grid;grid-template-columns:160px 1fr;gap:16px;padding:14px 4px;border-bottom:1px solid var(--line-2);align-items:baseline}
+.pg-spec dt{font-size:12.5px;font-weight:700;color:var(--muted)}
+.pg-spec dd{margin:0;font-size:14.5px;font-weight:600;color:var(--ink);line-height:1.65;word-break:keep-all}
+
+.pg-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(10px,1.6vw,16px);max-width:900px;margin:0 auto}
+.pg-card{display:flex;flex-direction:column;align-items:center;justify-content:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:clamp(18px,2.4vw,26px) clamp(14px,2vw,20px);text-align:center}
+.pg-card-k{font-size:11.5px;font-weight:800;letter-spacing:.1em;color:var(--accent)}
+.pg-card-v{margin-top:8px;font-size:clamp(15px,1.7vw,18px);font-weight:800;color:var(--ink);letter-spacing:-.03em;line-height:1.45;word-break:keep-all}
+.pg-card-d{margin-top:8px;font-size:13px;line-height:1.7;color:var(--muted)}
+.pg-card-tel{margin-top:6px;font-size:clamp(22px,2.4vw,27px);font-weight:900;color:var(--navy);letter-spacing:.01em}
+.pg-card-link{display:inline-flex;align-items:center;justify-content:center;margin-top:14px;height:42px;padding:0 18px;border-radius:999px;background:var(--navy);color:#fff;font-size:12.5px;font-weight:700;letter-spacing:-.01em}
+.pg-card-link:hover{background:var(--accent-d)}
+
+.pg-cta{padding:clamp(30px,4.4vw,52px) 0;background:var(--ivory);text-align:center;border-top:1px solid var(--line-2)}
+.pg-cta-t{font-size:clamp(17px,2.1vw,21px);font-weight:800;color:var(--ink);letter-spacing:-.03em}
+.pg-cta-btns{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:16px}
+.pg-cta .hero-cta,.pg-cta .promo-call{margin-top:0}
+
+@media (max-width:1024px){
+  :root{--hd-h:86px}
+  .hd-in{height:52px}
+  .hd-gnb{height:34px}
+}
+@media (max-width:780px){
+  .hd-gnb{gap:0;padding:0 8px}
+  .hd-gnb a{flex:1;justify-content:center;padding:0 4px;font-size:12px}
+  .hd-gnb a[aria-current="page"]::after{left:10px;right:10px}
+  .pg-spec div{grid-template-columns:92px 1fr;gap:10px}
+  .pg-spec dd{font-size:13.5px}
+  .pg-cards{grid-template-columns:1fr}
+}
+.pg-lead .nw,.pg-card-v .nw,.pg-spec dd .nw{white-space:nowrap}
